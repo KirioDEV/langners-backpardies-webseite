@@ -1,0 +1,48 @@
+<section id="standort" class="py-20 px-4 bg-base-100">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold mb-4">So finden Sie uns</h2>
+      <p class="text-base-content/70">
+        Braunschweiger Str. 22C · 38154 Königslutter am Elm
+      </p>
+    </div>
+
+    <div class="card bg-base-100 shadow-xl overflow-hidden">
+      <div class="card-body p-0">
+        <iframe
+          [src]="mapUrl"
+          class="w-full h-96 border-0"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Standort Langners Backparadies auf Google Maps"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row justify-center gap-8 mt-8 text-center">
+      <div class="flex items-center gap-2 justify-center">
+        <span class="text-2xl">📍</span>
+        <div class="text-left">
+          <p class="font-semibold">Adresse</p>
+          <p class="text-base-content/70 text-sm">Braunschweiger Str. 22C, 38154 Königslutter</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 justify-center">
+        <span class="text-2xl">🚗</span>
+        <div class="text-left">
+          <p class="font-semibold">Parkplätze</p>
+          <p class="text-base-content/70 text-sm">Direkt vor der Bäckerei verfügbar</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 justify-center">
+        <span class="text-2xl">🚌</span>
+        <div class="text-left">
+          <p class="font-semibold">Bus & Bahn</p>
+          <p class="text-base-content/70 text-sm">Haltestelle in Laufnähe</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
